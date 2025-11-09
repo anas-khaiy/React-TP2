@@ -1,3 +1,21 @@
+
+
+
+<img width="776" height="139" alt="Screenshot 2025-11-09 at 12 16 55 PM" src="https://github.com/user-attachments/assets/49258497-29f5-4ac1-93d5-8f729119a1f3" />
+
+<img width="776" height="184" alt="Screenshot 2025-11-09 at 12 18 29 PM" src="https://github.com/user-attachments/assets/1cc5ae09-7f50-409a-965f-91d83fff340f" />
+
+<img width="776" height="256" alt="Screenshot 2025-11-09 at 12 20 43 PM" src="https://github.com/user-attachments/assets/095d7cb7-0069-484e-922a-a0b11187d1c9" />
+
+<img width="776" height="893" alt="Screenshot 2025-11-09 at 12 26 10 PM" src="https://github.com/user-attachments/assets/6294da16-49db-4f88-be29-2d4435c186a8" />
+
+<img width="776" height="174" alt="Screenshot 2025-11-09 at 12 29 03 PM" src="https://github.com/user-attachments/assets/51f5cba1-5e01-4059-bbca-ffa949fc941d" />
+
+<img width="776" height="284" alt="Screenshot 2025-11-09 at 12 31 47 PM" src="https://github.com/user-attachments/assets/5a8409d2-a533-4e76-894e-735d3eb3773d" />
+
+<img width="559" height="400" alt="Screenshot 2025-11-09 at 12 34 16 PM" src="https://github.com/user-attachments/assets/d5da1db5-d4fc-478e-bdc7-9f12607df8fd" />
+
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
